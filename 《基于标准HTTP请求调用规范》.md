@@ -116,5 +116,5 @@ URL ，请求方法，请求Body参数
 ## 样例代码
 
 Java : 
-Python :
+Python : https://github.com/WeishuData/weishu-client/blob/master/python/weishu_client_http.py
 
