@@ -84,8 +84,10 @@ String clearText = "{"
 ### md5 生成过程
 加密前的查询条件字符串格式为：
 ```java
-String conditionStr = "name=" + name + ", bankId=" + bankId + ", idNum=" + idNum + ", phone=" + phone + "\"";
+String conditionStr = SoltKey + " name=" + name + ", bankId=" + bankId + ", idNum=" + idNum + ", phone=" + phone ;
 ```
+SoltKey 为开发这的`标识码`，由微数云平台创建用户的时候生成的唯一不重复的字码。
+
 	
 然后把该String字符串格式通过MD5加密算法，生成MD5密文，代码如下：
 ```java
